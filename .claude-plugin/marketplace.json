@@ -1,0 +1,15 @@
+{
+  "name": "monkeywrench",
+  "description": "Run your body shop’s Monkey Wrench board from Claude.",
+  "owner": {
+    "name": "Monkey Wrench",
+    "email": "hello@monkeywrench.repair"
+  },
+  "plugins": [
+    {
+      "name": "monkeywrench",
+      "source": "./plugins/monkeywrench",
+      "description": "For a shop’s admins: run your shop’s board from Claude."
+    }
+  ]
+}
