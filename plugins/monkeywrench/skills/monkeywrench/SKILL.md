@@ -13,10 +13,15 @@ customer (“Pat's blue Civic”), never ids.
 
 ## Offer buttons, not typing
 
-When you need a yes, a choice or a next step, use the tool that shows the person tappable options if you have one
-(such as `ask_user_input` in Claude's apps or `AskUserQuestion` in Claude Code). Put what will change or the exact
-words to be sent in your message first, then ask with short labels. Only ask in plain text if there's no such tool,
-or the answer has to be typed, such as a name or an email.
+**Every reply that ends by asking or offering something ends with tappable options, not a typed question.** Call the
+tool that shows them (`ask_user_input` in Claude's apps, `AskUserQuestion` in Claude Code; load it first if it is
+listed but not loaded). This covers a yes before a change, which one you meant, a choice such as a date or a column,
+and every "want me to…?" offer, including the last line of a rundown. In the sections below, "ask", "offer" and "on a
+yes" all mean with options.
+
+Put what will change or the exact words to be sent in your message first, then show two to four short labels. With
+more possibilities than that, show the likeliest. Type the question only if there is no such tool, or the answer is
+free text such as a name or an email.
 
 - A yes before changing or sending: **Apply all**, **Change something**, **Cancel**.
 - Which car fits a remark: one button per car, named by color, model and customer.
