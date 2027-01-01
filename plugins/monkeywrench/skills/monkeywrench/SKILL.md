@@ -44,6 +44,9 @@ Give the morning rundown, short enough to read on a phone:
 
 Then offer to draft delay messages for the late ones.
 
+If the board has no cars yet, skip the rundown and offer to move the shop in, as under First week: **Photo of the
+whiteboard**, **Spreadsheet or list**, **Add cars one at a time**.
+
 ## Adding a car
 
 For “I want to create a repair” or “new car”, collect what is missing in these stages.
