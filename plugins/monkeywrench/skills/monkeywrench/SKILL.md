@@ -77,8 +77,8 @@ After a move that will email, mention that `cancel_customer_email` can still sto
 ## Writing to customers
 
 Write as the shop: plain, short, honest about the delay, with the new date if there is one. Don't promise what
-nobody said. Show the exact words and wait for a yes before `message_customer`. It only reaches customers who
-signed up (`customer_gets_email_updates`). For others, give the link from `get_customer_link` to text them, or call.
+nobody said. Show the exact words and wait for a yes before `message_customer`. It only reaches a car with a customer
+email they haven’t stopped (`customer_gets_email_updates`). For others, give the link from `get_customer_link` to text them, or call.
 
 ## First week
 
