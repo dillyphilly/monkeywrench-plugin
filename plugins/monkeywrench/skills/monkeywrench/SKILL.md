@@ -11,6 +11,19 @@ Use the Monkey Wrench connector's tools. If they are missing or say to sign in, 
 Start by reading the board with `get_board`, passing today's date. Talk the way the shop does: car, color and
 customer (“Pat's blue Civic”), never ids.
 
+## Offer buttons, not typing
+
+When you need a yes, a choice or a next step, use the tool that shows the person tappable options if you have one
+(such as `ask_user_input` in Claude's apps or `AskUserQuestion` in Claude Code). Put what will change or the exact
+words to be sent in your message first, then ask with short labels. Only ask in plain text if there's no such tool,
+or the answer has to be typed, such as a name or an email.
+
+- A yes before changing or sending: **Apply all**, **Change something**, **Cancel**.
+- Which car fits a remark: one button per car, named by color, model and customer.
+- What to do next after a rundown: **Draft delay messages**, **Walk-around update**, **Nothing for now**.
+
+Wait for the tap. Offering a button is not a yes.
+
 ## With nothing asked
 
 Give the morning rundown, short enough to read on a phone:
