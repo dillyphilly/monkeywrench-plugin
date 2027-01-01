@@ -70,6 +70,12 @@ command line instead:
 
 Run `/reload-plugins`, then `/mcp` to sign in to the connector, then `/monkeywrench`.
 
+## Get the newest version
+
+1. On the web or desktop, go to **Customize > Skills** and open the **monkeywrench** skill.
+2. Press the **…** button and choose **Check for updates**.
+3. Start a new chat, so it uses the new version.
+
 ## If something isn't right
 
 | What you see | What to do |
@@ -78,7 +84,7 @@ Run `/reload-plugins`, then `/mcp` to sign in to the connector, then `/monkeywre
 | The tools are missing, or it asks you to sign in | Do step 3 again. |
 | “isn’t an admin of any shop” | Sign in with the email that is an admin, or ask an admin of your shop to make you one under Team. |
 | `/monkeywrench` is listed twice | You also saved it as your own skill. Delete that one under **Customize > Skills**. |
-| You want the newest version | Under **Customize > Plugins**, choose **Check for updates** on the marketplace. |
+| You want the newest version | Follow [Get the newest version](#get-the-newest-version). |
 
 A connection lasts while you use it, and lapses after 60 days unused. To disconnect, use the plugin's **Connectors**
 tab. To remove the plugin, choose **Remove** from its menu.
