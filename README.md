@@ -12,6 +12,13 @@ is late or stuck, walk-around updates, customer messages and tickets. For a shop
    your shop and press **Allow**.
 5. In a new chat, type `/monkeywrench`.
 
+## Use it on your phone
+
+You add the plugin once, on the web or desktop, as above. The Claude phone app can't add plugins, but after that it
+uses the one on your account. Sign in to the app with the same Claude account, start a new chat, type `/` and pick
+`monkeywrench`. No computer handy? Try [claude.ai/customize/plugins](https://claude.ai/customize/plugins) in your
+phone's browser.
+
 ## Set it up in Claude Code
 
 ```
