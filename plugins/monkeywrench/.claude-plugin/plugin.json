@@ -1,11 +1,12 @@
 {
   "name": "monkeywrench",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "For a shop’s admins: run your body shop’s Monkey Wrench board from Claude.",
   "author": {
     "name": "Monkey Wrench",
     "email": "hello@monkeywrench.repair"
   },
   "homepage": "https://monkeywrench.repair",
-  "privacyPolicyUrl": "https://monkeywrench.repair/privacy/"
+  "privacyPolicyUrl": "https://monkeywrench.repair/privacy/",
+  "displayName": "monkeywrench"
 }

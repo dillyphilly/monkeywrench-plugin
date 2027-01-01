@@ -9,7 +9,8 @@
     {
       "name": "monkeywrench",
       "source": "./plugins/monkeywrench",
-      "description": "For a shop’s admins: run your shop’s board from Claude."
+      "description": "For a shop’s admins: run your shop’s board from Claude.",
+      "displayName": "monkeywrench"
     }
   ]
 }
